@@ -34,9 +34,9 @@
     for (let i=1; i<rows; i++) { const y = i*refCanvas.height/rows; rc.beginPath(); rc.moveTo(0,y); rc.lineTo(refCanvas.width,y); rc.stroke(); }
     highlights.forEach((m,i) => {
       const x=m.col*refCanvas.width/cols, y=m.row*refCanvas.height/rows;
-      rc.fillStyle = i===0 ? 'rgba(88,201,189,.42)' : 'rgba(255,211,111,.24)';
+      rc.fillStyle = i===0 ? 'rgba(22,205,85,.72)' : 'rgba(255,145,25,.64)';
       rc.fillRect(x,y,refCanvas.width/cols,refCanvas.height/rows);
-      rc.strokeStyle = i===0 ? '#00ffe1' : '#ffcf64'; rc.lineWidth = Math.max(2,refCanvas.width/350);
+      rc.strokeStyle = i===0 ? '#16e45c' : '#ff9519'; rc.lineWidth = Math.max(2,refCanvas.width/350);
       rc.strokeRect(x,y,refCanvas.width/cols,refCanvas.height/rows);
       rc.fillStyle = '#071923'; rc.font = `bold ${Math.max(13,Math.round(refCanvas.width/45))}px sans-serif`;
       rc.fillText(String(i+1),x+4,y+Math.max(15,refCanvas.width/40));
